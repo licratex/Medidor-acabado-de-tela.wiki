@@ -11,9 +11,9 @@ La función se puede configurar cambiando valores en las siguientes etiquetas en
 
 1. T_DECIMALES: VALOR ENTRE 0 Y 3 que determina la cantidad de posiciones decimales al que se aproxima el numero, por ejemplo si la función recibe 8,299 y se solicita 1 solo decimal enviará por teclado "8,3"
 
-2. T_SEPARADOR: El separador decimal puede ser coma (,) o punto(.), el "0" inicia coma y el "1" indica punto.
+2. T_SEPARADOR: El separador decimal puede ser coma (,) o punto(.), el "0" indica coma y el "1" indica punto.
 
-3. T_MODO DE ENVÍO: Modo de envío: **ON REQUEST**(mediante un pulsador conectado al arduino el tag que se utiliza para este pin es **T_PRINT **se envía el dato al pc), **ALLWAYS**(la función envía continuamente el dato al pc), **DISABLE** (no envía dato al pc solo hace la aproximación), **STABLE** envía cuando el dato es estable (este modo de envío se explica a detalle al final de esta página).
+3. T_MODO DE ENVÍO: Modo de envío: **0=ON REQUEST**(mediante un pulsador conectado al arduino el tag que se utiliza para este pin es **T_PRINT **se envía el dato al pc), **1=ALLWAYS**(la función envía continuamente el dato al pc), **2=DISABLE** (no envía dato al pc solo hace la aproximación), **3=STABLE** envía cuando el dato es estable (este modo de envío se explica a detalle al final de esta página).
 
 4. T_TIEMPO: Periodo de muestreo (generalmente entre 1 y 10 segundos): Es el tiempo que se utiliza para determinar si la lectura es estable .
 
