@@ -9,7 +9,7 @@ Diseñar una función que pueda correr sobre una placa arduino (uno y mega cambi
 
 La función se puede configurar cambiando valores en las siguientes etiquetas en la cabecera del programa.
 
-1. T_DECIMALES: VALOR ENTRE 0 Y 3 que determina la cantidad de posiciones decimales al que se aproxima el numero, por ejemplo si la función recibe 8,299 y se solicita 1 solo decimal enviará por teclado "8,3"
+1. T_DECIMALES: VALOR ENTRE 0 Y 3 que determina la cantidad de posiciones decimales al que se aproxima el numero, por ejemplo si la función recibe 8,299 y se solicita 1 solo decimal enviará por teclado "8,3" **(se debe hacer la aproximación correcta).**
 
 2. T_SEPARADOR: El separador decimal puede ser coma (,) o punto(.), el "0" indica coma y el "1" indica punto.
 
