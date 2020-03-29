@@ -9,5 +9,6 @@ Esta tarjeta fue seleccionada, debido a que trae integrada comunicación USD en 
 [Turorial para utilizar placa como teclado](https://www.sparkfun.com/tutorials/337)<--- Click aquí  
 
 
-## Sensor herradura (para medir largo del rollo)
+## Sensor Largo de Rollo
 
+Para la elección del sensor, se debe tener en cuenta que, la velocidad lineal a la que se moverá la tela está entre 0 y 50 mts x min, la precisión que se requiere es de 1 cm. 
