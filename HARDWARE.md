@@ -1,6 +1,6 @@
 ## Tarjeta de desarrollo: 
 
-###Arduino Arduino Leonardo Pro Micro Atmega 32u4 Mini Tarjeta 5v 16mhz.  
+Arduino Arduino Leonardo Pro Micro Atmega 32u4 Mini Tarjeta 5v 16mhz.  
 
 [Información de la placa ProMicro](https://www.sparkfun.com/products/12640)<--- Click aquí  
 
