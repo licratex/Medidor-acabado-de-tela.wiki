@@ -2,7 +2,7 @@
 
 Arduino Arduino Leonardo Atmega 32u4 Mini Tarjeta 5v 16mhz.  
 
-[Información de la placa ProMicro](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo)<--- Click aquí  
+[Información de la placa Leonardo](https://www.arduino.cc/en/Main/Arduino_BoardLeonardo)<--- Click aquí  
 
 Esta tarjeta fue seleccionada, debido a que trae integrada comunicación USB en la placa, lo que elimina la necesidad por un segundo procesador y permite aparecer conectada en el pc como un teclado, mouse o un serial virtual (CDC).
 
