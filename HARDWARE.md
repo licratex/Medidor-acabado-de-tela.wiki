@@ -16,3 +16,7 @@ Para la elección del sensor, se debe tener en cuenta que, la velocidad lineal a
 ## Sensor Ancho de rollo
 
 A determinar.
+
+## Sensor de masa (peso)
+
+Se utilizará una balanza existente en la empresa la cual tiene comunicación RS232 y de allí se tomará el peso del rollo.
