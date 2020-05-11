@@ -11,4 +11,8 @@ Esta tarjeta fue seleccionada, debido a que trae integrada comunicación USB en 
 
 ## Sensor Largo de Rollo
 
-Para la elección del sensor, se debe tener en cuenta que, la velocidad lineal a la que se moverá la tela está entre 0 y 50 mts x min, la precisión que se requiere es de 1 cm. 
+Para la elección del sensor, se debe tener en cuenta que, la velocidad lineal a la que se moverá la tela está entre 0 y 50 mts x min, la precisión que se requiere es de 1 cm. De momento se utilizará un sensor infrarrojo de 5VDC que está disponible y posteriormente se debe cambiar por un sensor de herradura del mismo voltaje.
+
+## Sensor Ancho de rollo
+
+A determinar.
